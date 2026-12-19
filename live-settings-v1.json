@@ -282,7 +282,7 @@
         "move_y_dp": 0,
         "built_in_size_sp": 13.0
       },
-      "default_active": "Cookies Active",
+      "default_active": "Cookies: Vpn Only",
       "restore_default": {
         "text": "Restore built-in",
         "size_sp": null,
